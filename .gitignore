@@ -27,9 +27,11 @@ dist-ssr
 server/node_modules
 server/.env
 
-# AI TensorFlow service
-ai-tensorflow/.venv/
-ai-tensorflow/env/
-ai-tensorflow/models/*.keras
-ai-tensorflow/models/saved_model/
-ai-tensorflow/models/checkpoints/
+# AI services (chat + grammar)
+ai/.venv/
+ai/chat/.env
+ai/grammar/.venv/
+ai/grammar/env/
+ai/grammar/models/*.keras
+ai/grammar/models/saved_model/
+ai/grammar/models/checkpoints/

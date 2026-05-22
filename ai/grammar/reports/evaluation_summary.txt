@@ -1,0 +1,13 @@
+Grammar Acceptability — Evaluation Report
+============================================
+Model: /Users/zacky/dicoding/test-sentence/ai/grammar/models/grammar_acceptability.keras
+Generated: 2026-05-22T07:35:58.527895+00:00
+
+Rubric: accuracy >= 85%, MAE <= 0.02
+Overall pass (test): True
+
+[TRAIN] n=2940 accuracy=0.9861 mae=0.0145 pass=True
+[VAL] n=630 accuracy=0.9841 mae=0.0205 pass=False
+[TEST] n=630 accuracy=0.9857 mae=0.0182 pass=True
+
+This file is for ML/offline review only — not exposed via API.

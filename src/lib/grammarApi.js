@@ -33,5 +33,5 @@ export async function checkGrammar(sentence, mode = 'grade') {
 }
 
 export function grammarServiceHint() {
-  return `Start the API: cd ai-tensorflow && uvicorn api.main:app --host 0.0.0.0 --port 5002 (${GRAMMAR_API_BASE_URL})`
+  return `Start AI services: cd ai && ./start.sh (${GRAMMAR_API_BASE_URL})`
 }

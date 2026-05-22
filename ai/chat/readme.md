@@ -4,7 +4,7 @@
 
 ### 1. Navigate to project directory
 
-cd ai-service
+cd ai/chat
 
 ### 2. Create virtual environment
 

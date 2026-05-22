@@ -27,7 +27,7 @@ Tidak perlu langkah lain: jika `train.csv` sudah ada, training langsung memakai 
 ## Setup & training
 
 ```bash
-cd ai-tensorflow
+cd ai/grammar
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt

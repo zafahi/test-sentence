@@ -68,7 +68,7 @@ def health():
         message = "TensorFlow grammar model loaded"
     except FileNotFoundError:
         ready = False
-        message = "Model not trained. Run: cd ai-tensorflow && python -m src.train"
+        message = "Model not trained. Run: cd ai/grammar && python -m src.train"
     return {"status": "ok" if ready else "degraded", "model_ready": ready, "message": message}
 
 

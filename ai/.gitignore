@@ -1,0 +1,13 @@
+.venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+
+grammar/.venv/
+grammar/env/
+grammar/models/*.keras
+grammar/models/saved_model/
+grammar/models/checkpoints/
+
+chat/.env
