@@ -1,82 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import GrammarReviewCard from '../components/GrammarReviewCard.jsx'
 import { learningLevels, markLessonCompleted } from '../data/learningData.js'
-
-function GrammarErrorList({ errors }) {
-  if (!Array.isArray(errors) || errors.length === 0) return null
-  return (
-    <ul className="mt-3 list-disc space-y-2 pl-5">
-      {errors.map((err, idx) => (
-        <li key={`${err.type}-${idx}`} className="text-slate-800">
-          {err.message}
-          {err.original_span ? (
-            <span className="mt-1 block text-xs text-slate-500">
-              &quot;{err.original_span}&quot;
-              {err.corrected_span ? ` → "${err.corrected_span}"` : ''}
-            </span>
-          ) : null}
-        </li>
-      ))}
-    </ul>
-  )
-}
-
-function GrammarReviewCard({ result, showScore = false }) {
-  if (!result || result.status === 'error') {
-    return (
-      <p className="text-sm text-red-600">
-        {result?.message || 'Grammar review unavailable.'}
-      </p>
-    )
-  }
-
-  const score = result.acceptability_score ?? result.grammar_score
-  const acceptableLabel =
-    result.is_acceptable === true
-      ? 'Acceptable'
-      : result.is_acceptable === false
-        ? 'Needs work'
-        : null
-
-  return (
-    <>
-      {showScore && score != null ? (
-        <div className="grid gap-3 sm:grid-cols-3">
-          <div>
-            <p className="font-medium text-slate-800">Score</p>
-            <p>{score}</p>
-          </div>
-          <div>
-            <p className="font-medium text-slate-800">Verdict</p>
-            <p>{acceptableLabel ?? '—'}</p>
-          </div>
-          <div>
-            <p className="font-medium text-slate-800">Writing level</p>
-            <p>{result.writing_level ?? '—'}</p>
-          </div>
-        </div>
-      ) : null}
-      {result.corrected_sentence ? (
-        <div className={showScore ? 'mt-3' : ''}>
-          <p className="font-medium text-slate-800">Corrected sentence</p>
-          <p className="whitespace-pre-wrap text-slate-900">{result.corrected_sentence}</p>
-        </div>
-      ) : null}
-      {result.errors?.length > 0 ? (
-        <div className="mt-3">
-          <p className="font-medium text-slate-800">What to fix</p>
-          <GrammarErrorList errors={result.errors} />
-        </div>
-      ) : null}
-      {result.feedback ? (
-        <div className="mt-3">
-          <p className="font-medium text-slate-800">Feedback</p>
-          <p className="whitespace-pre-wrap text-slate-900">{result.feedback}</p>
-        </div>
-      ) : null}
-    </>
-  )
-}
+import { checkGrammar, grammarServiceHint } from '../lib/grammarApi.js'
 
 const lessonPacks = {
   beginner: {
@@ -263,8 +189,6 @@ export default function LessonPage() {
   const [grammarLoading, setGrammarLoading] = useState(false)
   const [grammarError, setGrammarError] = useState(null)
   const assistTimeout = useRef(null)
-  const GRAMMAR_API_BASE_URL = import.meta.env.VITE_GRAMMAR_API_URL?.replace(/\/$/, '') || 'http://localhost:5002'
-  const GRAMMAR_API_URL = `${GRAMMAR_API_BASE_URL}/check-grammar`
 
   const steps = useMemo(() => getLessonContent(level, lessonId), [level, lessonId])
   const step = steps[currentIndex]
@@ -339,20 +263,10 @@ export default function LessonPage() {
     setGrammarError(null)
 
     try {
-      const response = await fetch(GRAMMAR_API_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ sentence, mode }),
-      })
-
-      const data = await response.json()
-      if (!response.ok || data.status === 'error') {
-        throw new Error(data.message || 'Grammar service error')
-      }
-
+      const data = await checkGrammar(sentence, mode)
       setGrammarResults((prev) => ({ ...prev, [stepId]: data }))
-    } catch (error) {
-      setGrammarError(`Unable to load grammar assist. Make sure the grammar service is running at ${GRAMMAR_API_URL}. If you use the ai-sentence API, run: python ai-sentence/app.py`)
+    } catch {
+      setGrammarError(`Unable to load grammar assist. ${grammarServiceHint()}`)
     } finally {
       setGrammarLoading(false)
     }
@@ -408,26 +322,14 @@ export default function LessonPage() {
           continue
         }
         try {
-          const response = await fetch(GRAMMAR_API_URL, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ sentence: text, mode: 'grade' }),
-          })
-          const data = await response.json()
+          const data = await checkGrammar(text, 'grade')
           if (cancelled) return
-          if (!response.ok || data.status === 'error') {
-            updates[e.id] = {
-              status: 'error',
-              message: data.message || 'Grammar service error',
-            }
-          } else {
-            updates[e.id] = data
-          }
-        } catch {
+          updates[e.id] = data
+        } catch (err) {
           if (cancelled) return
           updates[e.id] = {
             status: 'error',
-            message: `Unable to load grammar review. Make sure the grammar service is running at ${GRAMMAR_API_URL}.`,
+            message: err.message || `Unable to load grammar review. ${grammarServiceHint()}`,
           }
         }
       }
@@ -443,7 +345,7 @@ export default function LessonPage() {
       cancelled = true
       setGrammarReviewLoading(false)
     }
-  }, [showReview, isFinished, essays, selectedOptions, GRAMMAR_API_URL])
+  }, [showReview, isFinished, essays, selectedOptions])
 
   const handleNext = () => {
     if (!canProceed) return
@@ -517,10 +419,10 @@ export default function LessonPage() {
                       </div>
 
                       {!userText ? null : grammarReviewLoading ? (
-                        <p className="mt-4 text-sm text-slate-500">Loading grammar score…</p>
+                        <p className="mt-4 text-sm text-slate-500">Loading writing score…</p>
                       ) : grammarReviewResults[s.id] ? (
                         <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
-                          <p className="mb-3 font-semibold text-slate-900">Grammar review (score)</p>
+                          <p className="mb-3 font-semibold text-slate-900">Writing review</p>
                           <GrammarReviewCard result={grammarReviewResults[s.id]} showScore />
                         </div>
                       ) : (
@@ -745,7 +647,8 @@ export default function LessonPage() {
             <div className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm text-slate-700">
               <p className="font-semibold text-slate-900">How grammar assist works</p>
               <p className="mt-2 text-slate-600">
-                While you type, you only get writing tips (corrected example, what to fix, feedback) — no score. After you finish the lesson, open <span className="font-medium text-slate-800">Review Your Answers</span> to see acceptability score and full grammar review for each essay.
+                While you type, you only get live writing tips (suggested wording and fixes) — no score yet. After you finish the lesson, open{' '}
+                <span className="font-medium text-slate-800">Review Your Answers</span> to see your score (%) and writing level for each essay.
               </p>
             </div>
             <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-end">
@@ -762,7 +665,7 @@ export default function LessonPage() {
             {grammarLoading && <p className="mt-3 text-sm text-slate-500">Checking your sentence for tips…</p>}
             {grammarResult ? (
               <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-700">
-                <p className="mb-2 font-semibold text-slate-900">Realtime writing tip</p>
+                <p className="mb-2 font-semibold text-slate-900">Writing tips</p>
                 <GrammarReviewCard result={grammarResult} />
               </div>
             ) : null}

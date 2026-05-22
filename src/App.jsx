@@ -12,7 +12,6 @@ import PlaceholderPage from './pages/PlaceholderPage.jsx'
 import RegisterPage from './pages/RegisterPage.jsx'
 import LevelDetailPage from './pages/LevelDetailPage.jsx'
 import LessonPage from './pages/LessonPage.jsx'
-
 export default function App() {
   return (
     <BrowserRouter>

@@ -27,8 +27,9 @@ dist-ssr
 server/node_modules
 server/.env
 
-# AI sentence service ignores
-ai-sentence/.venv/
-ai-sentence/env/
-ai-sentence/grammar_corrector/
-ai-sentence/.env
+# AI TensorFlow service
+ai-tensorflow/.venv/
+ai-tensorflow/env/
+ai-tensorflow/models/*.keras
+ai-tensorflow/models/saved_model/
+ai-tensorflow/models/checkpoints/
