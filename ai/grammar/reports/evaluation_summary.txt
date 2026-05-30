@@ -1,0 +1,13 @@
+Grammar Acceptability — Evaluation Report
+============================================
+Model: C:\Users\zacky\OneDrive\Documents\tugas\Dicoding\capstone\lumen\ai\grammar\models\grammar_acceptability.keras
+Generated: 2026-05-30T09:40:50.429159+00:00
+
+Rubric: accuracy >= 85%, MAE <= 0.02
+Overall pass (test): False
+
+[TRAIN] n=10955 accuracy=0.6926 mae=0.2419 pass=False
+[VAL] n=827 accuracy=0.6336 mae=0.2866 pass=False
+[TEST] n=818 accuracy=0.6235 mae=0.2886 pass=False
+
+This file is for ML/offline review only — not exposed via API.

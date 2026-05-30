@@ -1,0 +1,528 @@
+sentence,label,acceptability_score,difficulty
+The sailors rode the breeze clear of the rocks.,1,0.93,intermediate
+The weights made the rope stretch over the pulley.,1,0.83,intermediate
+The mechanical doll wriggled itself loose.,1,0.96,beginner
+"If you had eaten more, you would want less.",1,0.91,intermediate
+"As you eat the most, you want the least.",0,0.05,intermediate
+"The more you would want, the less you would eat.",0,0.48,intermediate
+"I demand that the more John eat, the more he pays.",0,0.37,intermediate
+"Mary listens to the Grateful Dead, she gets depressed.",1,0.94,intermediate
+"The angrier Mary got, the more she looked at pictures.",1,0.74,intermediate
+"The higher the stakes, the lower his expectations are.",1,0.84,intermediate
+"The more Fred is obnoxious, the less attention you should pay to him.",1,0.81,advanced
+John was lots more obnoxious than Fred.,1,0.98,intermediate
+"The more people you give beer to, the more people get sick.",1,0.89,intermediate
+"The more does Bill smoke, the more Susan hates him.",0,0.4,intermediate
+"The more pictures of him that appear in the news, the more embarrassed John becomes.",1,0.83,advanced
+"Every senator seems to become more corrupt, as he talks to more lobbyists.",1,0.77,advanced
+Who does John visit Sally because he likes?,0,0.27,intermediate
+Marianne did not leave.,1,0.72,beginner
+He could not have been working.,1,0.95,beginner
+He can not have been working.,1,0.89,beginner
+You will believe Bob.,1,0.93,beginner
+John has not kissed Mary.,1,0.81,beginner
+I said that never in my life had I seen a place like Bangor.,1,0.99,advanced
+Mickey looked up it.,0,0.44,beginner
+There tended to be a lot of discussion.,1,0.93,intermediate
+John tried to be a good boy.,1,0.76,intermediate
+John is eager.,1,0.84,beginner
+We want John to win.,1,0.71,beginner
+The box contained the ball from the tree.,0,0.08,intermediate
+The tube was escaped by gas.,0,0.33,beginner
+Water bubbled up out of the kettle.,1,0.92,intermediate
+The tub leaked water.,1,0.99,beginner
+What the water did to the bottle was fill it.,0,0.16,intermediate
+What the water did to the whole bottle was fill it.,0,0.18,intermediate
+The tank leaked the fluid free.,1,0.84,beginner
+John lay the ball in the box.,1,0.76,intermediate
+John owns the book.,1,0.74,beginner
+We persuaded Mary to leave and Sue to stay.,1,0.84,intermediate
+"Most people probably consider, even though the courts didn't actually find, Klaus guilty of murder.",1,0.77,advanced
+Mary beautifully plays the violin.,0,0.33,beginner
+"Clearly, John probably will immediately learn French perfectly.",1,0.83,intermediate
+Sue gave to Bill a book.,0,0.41,beginner
+The men will all leave.,1,0.91,beginner
+John went home.,1,0.79,beginner
+They represented seriously to the dean Mary as a genuine linguist.,0,0.41,intermediate
+Us love they.,0,0.39,beginner
+It is nice to go abroad.,1,0.82,beginner
+Mary intended John to go abroad.,0,0.14,beginner
+I remembered having kissed Mary.,1,0.9,beginner
+"I can't believe Fred won't, either.",1,0.74,beginner
+"John wants to read Fred's story, and I also want to.",1,0.76,intermediate
+"We wanted to invite someone, but we couldn't decide who to.",0,0.0,intermediate
+"Mary will read Fred's story, and Joe will read Holly's.",1,0.94,intermediate
+"Mary claimed that eating cabbage, Holly shouldn't.",1,0.9,intermediate
+Mary came to be introduced by the bartender and I also came to be.,0,0.35,advanced
+"If I can, I will work on it.",1,0.93,intermediate
+"Joe's neuroses bother his patrons, and Sally does too.",1,0.84,intermediate
+"I know which book José didn't read for class, and which book Lilly did it for him.",0,0.28,advanced
+"This is the book which Bob reviewed, and this is the one which Fred won't do it.",0,0.07,advanced
+"I know which book Mag read, and which book Bob said that you hadn't.",1,0.73,advanced
+"I know which book Mag read, and which book Bob read my report that you hadn't.",0,0.33,advanced
+I'm sure I would like him to eat fruit more than I would cookies.,1,0.84,advanced
+Rusty talked about himself only after Mary did talk about him.,1,0.87,intermediate
+Fred talked about everything before Rusty did talk about something.,1,0.93,intermediate
+John often meets Mary.,1,0.89,beginner
+The problem perceives easily.,0,0.27,beginner
+A hundred men surrounded the fort.,1,0.87,beginner
+We elected me.,1,0.79,beginner
+Which report that John was incompetent did he submit?,0,0.02,intermediate
+Mary has always preferred lemons to limes.,1,0.83,intermediate
+He let the cats which were whining out.,1,0.76,intermediate
+What did Bill buy?,1,0.82,beginner
+Mary saw the boy walking toward the railroad station.,1,0.96,intermediate
+A proof that the claim had been made was given that John had lied.,0,0.11,advanced
+He attributed to a short circuit which was caused by an overloaded transducer the fire which destroyed most of my factory.,1,0.72,advanced
+The mayor regarded as being absurd the proposal to build a sidewalk from Dartmouth to Smith.,0,0.14,advanced
+I want that Bill left to remain a secret.,0,0.14,intermediate
+I know a man who Tom drives as drives.,0,0.32,intermediate
+"Drowning cats, which is against the law, are hard to rescue.",0,0.27,intermediate
+Muriel said nothing else than that she had been insulted.,1,0.94,intermediate
+Himself is understood by Rutherford.,0,0.33,beginner
+I feel that Arch will show up.,1,0.82,intermediate
+The proof this set is recursive is difficult.,0,0.4,intermediate
+The madrigals which Henry plays the lute and sings sound lousy.,0,0.08,intermediate
+"Tom picked these grapes, and I washed some turnips, and Suzie will prepare these grapes.",1,0.71,advanced
+Where did you go and who ate what?,1,0.73,intermediate
+Which boy's did we elect guardian's employer president?,0,0.35,intermediate
+How sane is Peter?,1,0.84,beginner
+I live at the place where Route 150 crosses the River and my dad lives at the place where Route 150 crosses the Hudson River too.,1,0.75,advanced
+I live at the place where Route 150 crosses the Hudson River and my dad lives at it too.,0,0.25,advanced
+Who is she trying to make up to now?,1,0.75,intermediate
+Wind was gotten of a plot to negotiate an honorable end to the war in Vietnam.,0,0.34,advanced
+Mike talked about politics yesterday to my friends.,1,0.83,intermediate
+It was expected by the reporters that the principal would fire some teacher.,1,0.81,advanced
+Which hat did Mike quip that she never wore?,0,0.15,intermediate
+Which girl did Mike quip never wore this hat?,0,0.31,intermediate
+We donated wire for the convicts to build cages with.,1,0.81,intermediate
+I won't have some money.,0,0.04,beginner
+Do you believe the claim that somebody was looking for something?,1,0.74,intermediate
+I won't ask you to believe that he tried to force me to give her any money.,1,0.99,advanced
+That Sam sometimes didn't sleep must have pleased somebody.,1,0.97,intermediate
+I talked to Winston about himself.,1,0.91,beginner
+"That the fuzz wanted him worried John, but that the fuzz wanted her didn't worry Mary.",1,0.78,advanced
+I'll work on it if Sam will be working on it.,1,0.99,intermediate
+I'll work on it if I can.,1,0.93,intermediate
+Here's a knife with which for you to cut up the onions.,0,0.35,intermediate
+"Fluffy is sick, which not everybody knows.",1,0.83,intermediate
+Maxwell is quite a doctor.,1,0.78,beginner
+"The younger woman might have been tall and, and the older one definitely was, blond.",0,0.05,advanced
+"Sally is tall, and may be blond, and Sheila is short, and definitely is, blond.",1,0.97,advanced
+I have to try to finish grading some papers.,1,0.84,intermediate
+The socks are ready for for you to put on to be planned.,0,0.1,advanced
+It is easy to play sonatas on this violin.,1,0.79,intermediate
+This violin is difficult to play sonatas on.,1,0.87,intermediate
+My mother is easy to please my father and.,0,0.09,intermediate
+"Poor Bill, it had started to rain and he had no umbrella.",1,0.96,intermediate
+"That the cops spoke to the janitor about it yesterday is terrible, that robbery.",0,0.37,advanced
+"Every student, and he wears socks, is a swinger.",0,0.35,intermediate
+That girl was given my binoculars by him.,1,0.83,intermediate
+Bill didn't allege that Roger had eaten anything.,1,0.89,intermediate
+Nobody who hates to eat anything should work in a delicatessen.,1,0.88,intermediate
+Everybody around here who ever buys anything on credit talks in his sleep.,1,0.89,advanced
+I can't remember the name of somebody who had misgivings.,0,0.04,intermediate
+"No writer, and no playwright, meets in Vienna.",0,0.2,intermediate
+"No writer, nor any playwright, meets in Vienna.",0,0.02,intermediate
+That you will marry any student is not certain.,1,0.85,intermediate
+Felicia kicked the ball off the bench.,1,0.8,intermediate
+I sent the package halfway around the world.,1,0.74,intermediate
+Sam gave the ball out of the basket.,0,0.05,intermediate
+Sam offered the ball out of the basket.,0,0.29,intermediate
+Park Square has a festive air.,1,0.75,beginner
+The worker will have a job.,1,0.98,beginner
+No one can forgive that comment to you.,0,0.28,intermediate
+"We launched the rocket to the moon, but it blew up before it got there.",1,0.8,advanced
+"Sarah promised Catherine her old car, but then gave it to her son instead.",1,0.88,advanced
+I lent the book partway to Tony.,0,0.01,intermediate
+The farmer loaded the cart with apples.,1,0.99,intermediate
+The farmer dumped the cart with apples.,0,0.24,intermediate
+Martha carved the baby a toy out of wood.,1,0.93,intermediate
+The bread cuts easily.,1,0.72,beginner
+Janet broke Bill on the finger.,0,0.24,beginner
+Janet broke the cup.,1,0.85,beginner
+The visitor rang the bell.,1,0.98,beginner
+We pulled free.,1,0.87,beginner
+That movie always shocks people.,1,0.84,beginner
+That movie always shocks.,1,0.78,beginner
+Sharon came the room.,0,0.16,beginner
+Bill sent a package to Tom.,1,0.86,beginner
+That acorn will grow into an oak tree.,1,0.83,intermediate
+He turned into a frog.,1,0.71,beginner
+I mixed the sugar into the butter.,1,0.95,intermediate
+Brian threw the fence with the stick.,0,0.44,intermediate
+Mira condemned Terry for the accident.,1,0.74,beginner
+We investigated the area for bombs.,1,0.87,beginner
+I sensed his eagerness.,1,0.73,beginner
+They praised the dedication in the volunteers.,0,0.33,intermediate
+The earth was believed to be round.,1,0.78,intermediate
+Sarah smiled a charming smile.,1,0.9,beginner
+Sandra beamed a cheerful welcome.,1,0.92,beginner
+You've really lived it up.,1,0.93,beginner
+Paperback books lift onto the table easily.,0,0.05,intermediate
+The books lifted onto the table.,0,0.45,beginner
+Jessica loaded boxes under the wagon.,1,0.77,beginner
+Jessica loaded boxes on the wagon.,1,0.71,beginner
+Jessica crammed boxes at the truck.,0,0.27,beginner
+Lora buttered at the toast.,0,0.18,beginner
+Carla shoveled the walk.,1,0.95,beginner
+Nora sent the book.,1,0.94,beginner
+Nora sent Peter the book.,1,0.8,beginner
+Carla slid the book.,1,0.99,beginner
+Carla slid at the book.,0,0.14,beginner
+Amanda carried the package to Pamela.,1,0.85,beginner
+Packages drive easily to New York.,0,0.13,beginner
+The chair pushed.,0,0.46,beginner
+We offered a job to her.,1,0.75,beginner
+A job offered.,0,0.02,beginner
+Brown presented a plaque to Jones.,1,0.83,beginner
+Carmen bought Mary a dress.,1,1.0,beginner
+Carmen obtained the spare part at the hardware store.,1,0.97,intermediate
+Michelle kept the desk with the papers.,0,0.37,intermediate
+Frances hid the presents in the drawer.,1,0.97,intermediate
+The needle poked the cloth.,1,0.97,beginner
+Carrie touched that cat.,1,0.86,beginner
+Herman whipped the sugar and the cream.,0,0.15,intermediate
+Linda taped the picture to the wall.,1,0.93,intermediate
+Linda taped the picture onto the wall.,1,0.9,intermediate
+The child and her mother clung together.,1,0.81,intermediate
+This flyer and that flyer differ.,1,0.73,beginner
+This flyer and that flyer differ apart.,0,0.37,intermediate
+The jeweller scribbled the contract with his name.,0,0.13,intermediate
+The gardener grew that acorn into an oak tree.,1,0.98,intermediate
+I shaped a loaf.,0,0.12,beginner
+The children amused.,0,0.06,beginner
+Susan whispered the news.,1,0.95,beginner
+Susan whispered at Rachel.,1,0.75,beginner
+Ellen said that melons were selling well.,1,0.75,intermediate
+Ellen said about the present conditions.,0,0.29,beginner
+Ellen warned Helen against skating on thin ice.,1,0.96,intermediate
+Cynthia nibbled on the carrot .,1,0.76,beginner
+Cynthia chewed.,0,0.15,beginner
+Paul laughed at Mary.,1,0.93,beginner
+Linda winked her lip.,0,0.48,beginner
+My heart is pounding me.,0,0.25,beginner
+Sharon fainted from hunger.,1,0.74,beginner
+The witch poisoned the children.,1,0.7,beginner
+A grandfather clock ticked in the hallway.,1,0.77,intermediate
+I squeaked the door.,0,0.06,beginner
+Over the fire there bubbled a fragrant stew.,1,0.9,intermediate
+Soaring temperatures are predicted for this weekend.,1,0.74,intermediate
+The fort fluttered with many flags.,0,0.25,beginner
+The voices echoed in the hall.,1,0.91,beginner
+The stream twists through the valley.,1,0.87,beginner
+There presented itself a wonderful opportunity yesterday.,0,0.1,intermediate
+A wonderful opportunity presented itself to him yesterday.,1,0.94,intermediate
+Out of the box jumped a little white rabbit.,1,0.91,intermediate
+Penny skated around the rink.,1,0.92,beginner
+Jackie accompanied Rose.,1,0.74,beginner
+many information was provided.,0,0.06,beginner
+John offers many advice.,0,0.45,beginner
+The cake that Jones got was more delicious than the one that Smith got.,1,0.82,advanced
+We recommend to eat less cake and pastry.,1,0.79,intermediate
+I saw that gas can explode.,1,0.85,beginner
+He washed her.,1,0.9,beginner
+Wash you!,0,0.47,beginner
+They have no in.,0,0.14,beginner
+Some my jobs are in jeopardy.,0,0.45,beginner
+It was the policeman met that several young students in the park last night.,0,0.01,advanced
+did the policeman meet in the park?,1,0.87,intermediate
+John put old books in the box.,1,0.89,intermediate
+The monkeys proud of their leader.,0,0.05,beginner
+John sounded very.,0,0.07,beginner
+I don't know if I should agree.,1,0.83,intermediate
+John bought a book on the table.,1,0.99,intermediate
+John called the president a fool.,1,0.88,beginner
+I forgot how good beer tastes.,1,0.98,beginner
+This teacher is a genius.,1,0.94,beginner
+A good friend is remained to me by him.,0,0.23,intermediate
+John ate his noodle quietly.,1,0.94,beginner
+A smith hammered the metal.,1,0.71,beginner
+Sandy removed her ballet shoes.,1,0.73,beginner
+This week will be a difficult one for us.,1,0.95,intermediate
+Benny worked in a shoe factory when he was a student.,1,0.94,intermediate
+Everyone hoped that she would sing.,1,0.77,beginner
+This proved a decisive factor.,1,0.86,beginner
+The crocodile devoured the doughnut.,1,0.88,beginner
+John is afraid of Bill.,1,0.96,beginner
+John put under the bathtub.,0,0.3,beginner
+John placed Kim behind the garage.,1,0.82,beginner
+Kim depends for Sandy.,0,0.18,beginner
+John put the book in the box.,1,0.83,intermediate
+John taught English Syntax to new students.,1,0.9,intermediate
+John regards Bill as a good friend.,1,0.96,intermediate
+Kim put in the box.,0,0.22,beginner
+The chickens seem fond of the farmer.,1,0.77,intermediate
+The rules require that the executives be polite.,1,0.77,intermediate
+That Fred was unpopular nominated Bill.,0,0.37,beginner
+They were taking a hard look at possible FTA.,1,0.94,intermediate
+John paid me against the book.,0,0.05,beginner
+The committee will study the feasibility of setting up a national computer network.,1,0.72,advanced
+We made them be rude.,1,0.88,beginner
+"After reading the pamphlet, Judy threw it into the garbage can.",1,0.74,intermediate
+Students studying English reads Conrad's Heart of Darkness while at university.,0,0.4,intermediate
+I read some of the book.,1,0.79,beginner
+Most of the fruit is rotten.,1,0.74,beginner
+Neither of students failed.,0,0.45,beginner
+I drank some of water.,0,0.08,beginner
+It is a golden hair.,1,0.79,beginner
+The boy in the doorway waved to his father.,1,0.75,intermediate
+"That dog is so ferocious, it even tried to bite itself.",1,0.73,intermediate
+He washed yourself.,0,0.01,beginner
+John is easy to please Kim.,0,0.03,beginner
+There seemed to be intelligent.,0,0.09,beginner
+John tried to please Stephen.,1,0.72,beginner
+We believed John to be a fountain in the park.,0,0.29,intermediate
+It tries to leave the country.,0,0.33,beginner
+John tries to leave the country.,1,0.82,beginner
+Under the bed seems to be a fun place to hide.,1,0.8,intermediate
+There is believed to be sheep in the park.,0,0.25,intermediate
+I hope to would study in France.,0,0.43,intermediate
+John can kick the ball.,1,0.96,beginner
+John will rain tomorrow.,0,0.02,beginner
+We expect there to will rain.,0,0.09,beginner
+John was found in the office.,1,0.77,beginner
+Did the child be in the school?,0,0.12,intermediate
+It did not rain.,1,0.87,beginner
+John wants not to leave the town.,1,0.82,intermediate
+"Mary likes to tour art galleries, but Bill hates to.",1,0.71,intermediate
+They needn't take this exam.,1,0.81,beginner
+Ann may spend her vacation in Italy.,1,0.86,intermediate
+"They love to play golf, but I do not.",1,0.73,intermediate
+"George has spent a lot of money, hasn't he?",1,0.95,intermediate
+"As a statesman, scarcely could he do anything worth mentioning.",1,0.72,intermediate
+We never found any of the unicorns.,1,0.98,intermediate
+One of Korea's most famous poets wrote these lines.,1,0.73,intermediate
+Somebody apparently struck the unidentified victim during the early morning hours.,1,0.95,intermediate
+The car was driven.,1,0.97,beginner
+Ricky can be relied on.,1,0.99,beginner
+The bed was slept in.,1,0.94,beginner
+A pound was weighed by the book.,0,0.38,intermediate
+Who do you think Tom saw?,1,0.89,beginner
+he had spent five thousand dollars.,1,0.93,beginner
+Fed knows which politician her to vote for.,0,0.07,intermediate
+How did you guess that he fixed the computer?,1,0.86,intermediate
+The committee knows whose efforts to achieve peace the world should honor.,1,0.85,intermediate
+Which house does your friend live?,0,0.42,beginner
+the baker from whom I bought these bagels left.,1,0.84,intermediate
+I found the place where we can relax.,1,0.82,intermediate
+Jack is the person with whom Jenny fell in love with.,0,0.31,intermediate
+There is a bench to sit on.,1,0.78,intermediate
+I met the man who grows peaches.,1,0.74,intermediate
+Which topic did you choose without getting his approval?,1,0.84,intermediate
+Which topic did you get bored because Mary talked about?,0,0.2,intermediate
+That is the reason why he resigned.,1,0.77,intermediate
+It bothers me that John coughs.,1,0.81,beginner
+To please John is easy.,1,0.81,beginner
+Kim is eager to please Tom.,1,0.8,beginner
+That we invaded Iraq really bites.,1,0.81,beginner
+It annoys me that Fido barks.,1,0.91,beginner
+Who achieved the best result was Angela.,0,0.15,intermediate
+It was the peasant girl who got it.,1,0.98,intermediate
+That kind of person is hard to find anyone to look after.,1,0.97,intermediate
+A sick owl doesn't hunt mice.,1,0.84,beginner
+Each candidate who has interest in semantics will be admitted to the department.,1,0.8,advanced
+Each author whose contribution is written in any language other than English will provide a summary in English.,1,0.86,advanced
+I'm sure we even got these tickets!,1,0.95,intermediate
+I'm even sure we got these tickets!,1,0.9,intermediate
+It's not because I have any sympathy for urban guerillas that I helped him.,1,0.94,advanced
+It isn't because Sue said anything bad about me that I'm angry.,1,0.86,intermediate
+"That he was hungry, John whined.",0,0.31,beginner
+I gave Mary after the party a book.,0,0.14,intermediate
+"Because she's so pleasant, as for Mary I really like her.",0,0.36,intermediate
+"Though he may hate those that criticize Carter, it doesn't matter.",1,0.76,intermediate
+With no job would John be happy.,1,0.91,intermediate
+I have much of the manuscript left to type.,1,0.96,intermediate
+He's a more reliable man.,1,0.74,beginner
+Any trouble is what I don't want.,0,0.3,intermediate
+They may grow as high as bamboo.,1,0.73,intermediate
+Some of them made as many errors as 20.,1,0.92,intermediate
+Sally kissed himself.,0,0.04,beginner
+Drew believes I think Rosie loves magazine ads.,1,0.98,intermediate
+"Dave, Dan, Erin, Jaime, and Alina left.",1,0.74,intermediate
+"Hopefully, we'll make it through the winter without snow.",1,0.99,intermediate
+Blue leather shows herself that Betsy is pretty.,0,0.39,intermediate
+Gwen hit the baseball.,1,0.88,beginner
+I hit that you knew the answer.,0,0.38,intermediate
+I've lost my wallet or I've lost my mind.,1,0.94,intermediate
+It was a brand new car that he bought.,1,0.98,intermediate
+He likes cookies and he hates crumb cake.,1,0.78,intermediate
+They chased the man with the car.,1,0.88,intermediate
+I didn't have a red cent.,1,0.73,beginner
+the book of poems and from Blackwell takes a very long time to read.,0,0.3,advanced
+the one with a red cover takes a very long time to read.,1,0.75,advanced
+John has a fear of dogs.,1,0.87,beginner
+The building's the roof is leaking.,0,0.28,beginner
+the panther's the coat is dark black.,0,0.23,intermediate
+Colin asked if they could get a mortgage.,1,0.86,intermediate
+The man I saw get into the cab robbed the bank.,1,0.93,intermediate
+I know you eat asparagus.,1,0.94,beginner
+John's drum will always bother me.,1,0.85,beginner
+An evil thought struck Dave.,1,0.88,beginner
+In the classroom John put the book on the table.,1,0.98,intermediate
+Phillip gave the medal to the soldier.,1,0.74,intermediate
+Heidi thinks that Andy to eat salmon flavored candy bars.,0,0.06,intermediate
+Heidi thinks that Andy should eat salmon flavored candy bars.,1,0.73,intermediate
+He danced.,1,0.9,beginner
+Did Calvin his homework?,0,0.21,beginner
+Sylvia was slapping Jeff upside the head in martial arts class.,1,0.93,intermediate
+"If I am a rich man, I'd buy a diamond ring.",0,0.33,intermediate
+"If he were a rich man, he'd buy a diamond ring.",1,0.8,intermediate
+John is likely to leave.,1,0.97,beginner
+The manager laughed.,1,0.93,beginner
+Was sunk.,0,0.13,beginner
+Who did you think kissed the gorilla?,1,0.81,intermediate
+Have you seen my model airplane collection?,1,0.79,intermediate
+It seems that Lucy was mugged.,1,0.75,beginner
+I ate a salad that was filled with lima beans.,1,0.74,intermediate
+There were four men arriving at the station when I pulled up.,1,0.98,intermediate
+Jean is reluctant to dance.,1,0.83,beginner
+I want her to dance.,1,0.81,beginner
+Jean persuaded Robert.,1,0.92,beginner
+Jean wants Bill to do the Macarena.,1,0.87,intermediate
+The children admire their mother.,1,0.98,beginner
+Who has Peter talked with?,1,0.93,beginner
+Heidi likes her violin.,1,0.84,beginner
+John thinks that Mary loves himself.,0,0.18,beginner
+Which pictures of himself does John like?,1,1.0,intermediate
+Any owl hunts mice.,1,0.92,beginner
+Any man didn't eat dinner.,0,0.47,beginner
+A pilot could be flying this plane.,1,0.74,intermediate
+"Everybody who attended last week's huge rally, whoever they were, signed the petition.",1,0.96,advanced
+Anybody who attended last week's huge rally signed the petition.,1,0.89,intermediate
+"Any tiger has orange fur, marked with black stripes.",1,0.74,intermediate
+"Any albino tiger has orange fur, marked with black stripes.",1,0.88,intermediate
+You must pick any flower you see.,1,0.91,intermediate
+Any pilot on duty today could be flying this plane.,1,0.7,intermediate
+"You may pick every flower, but leave a few for Mary.",0,0.22,intermediate
+The Dodgers beat the Red Sox and were beaten by the Giants.,1,0.95,intermediate
+In which car was the man seen?,1,0.79,intermediate
+The man who Mary loves and Sally hates computed my tax.,1,0.84,intermediate
+The kennel which Mary made and Fido sleeps has been stolen.,0,0.22,intermediate
+Tom said he would and Bill actually did eat a raw eggplant.,1,0.79,intermediate
+The wealthy young man bought that piano for his secret fiancée.,1,0.98,intermediate
+The dog stole the turkey.,1,0.93,beginner
+a tall building.,1,0.73,beginner
+This building is tall.,1,1.0,beginner
+I like the book which you gave me.,1,0.96,intermediate
+Captain Wentworth wrote a letter to Anne Elliott.,1,0.79,intermediate
+She asked was Alison coming to the party.,1,0.95,intermediate
+They realised that never had Sir Thomas been so offended.,1,0.73,intermediate
+Fanny regretted having to talk to Aunt Norris.,1,1.0,intermediate
+"Knowing the country well, he took a short cut.",1,0.9,intermediate
+He left the train with somebody else's wallet in his pocket.,1,0.9,intermediate
+Magnus went to Ireland.,1,0.73,beginner
+Who did John send the book?,1,0.97,beginner
+The idea dismayed the Prime Minister that the Dome was dull.,1,0.71,intermediate
+Came right in he did without so much as a knock.,1,0.77,intermediate
+Harriet admired Mr Knightley.,1,0.74,beginner
+The book is boring.,1,0.93,beginner
+Ethel wishes to ask you some awkward questions.,1,0.76,intermediate
+Emma made Harriet some food.,1,0.97,beginner
+The window was broken with a hammer.,1,0.9,intermediate
+The fugitive lay motionless in order to avoid discovery.,1,0.71,intermediate
+The guard marched the prisoners round the yard.,1,0.7,intermediate
+Frank Churchill crossed the street.,1,0.72,beginner
+Emma and Harriet were attacked yesterday.,1,0.88,beginner
+Fiona might be here by 5 o'clock.,1,0.94,intermediate
+I am both expecting to get the job and of the opinion that it is a desirable one.,1,0.77,advanced
+Pat was awarded the Golden Fleece Award and very upset about it.,1,0.95,intermediate
+Kim alienated cats and beating his dog.,0,0.03,intermediate
+They knew that pictures of each other would be on sale.,1,0.94,intermediate
+Which article did Terry file papers without reading?,0,0.45,intermediate
+I want to try and buy some whiskey.,1,0.93,intermediate
+She goes and buying some whiskey.,0,0.34,beginner
+Kim and Terry is happy.,0,0.41,beginner
+Kim gave a dollar to Bobbie and a dime to Jean.,1,0.71,intermediate
+This girl in the red coat will put a picture of Bill in the mailbox and on your desk before tomorrow.,1,0.76,advanced
+"Put a picture of Bill on your desk before tomorrow, this girl in the red coat will put a picture of Bill on your desk before tomorrow.",0,0.06,advanced
+"Picture of Bill, this girl in the red coat will put a picture of Bill on your desk before tomorrow.",0,0.25,advanced
+Ann bought a first edition of Richard III for $1000.,1,0.92,intermediate
+John became deadly afraid of flying.,1,0.89,beginner
+What John promised is to be gentle.,1,0.96,intermediate
+Henri wants to buy which books about cooking?,1,0.75,intermediate
+I will fix the computer for Carol.,1,0.92,intermediate
+Smith loaned a valuable collection of manuscripts to the library.,1,0.76,intermediate
+The paper is cut by Mary.,1,0.78,beginner
+It was from six to nine or it took place from six to nine.,1,0.91,advanced
+"Suddenly, there arrived two inspectors from the INS.",1,0.99,intermediate
+"The soup cooks, thickens.",1,0.88,beginner
+I gave money to the charity.,1,0.72,beginner
+John asked.,1,0.88,beginner
+I saw even the student.,1,0.71,beginner
+John whispered Mary left.,0,0.43,beginner
+Mary wonders that Bill will come.,0,0.35,beginner
+Sophie will theater.,0,0.08,beginner
+John finished the cake and drank the lemonade.,1,0.73,intermediate
+Herself likes Mary's mother.,0,0.09,beginner
+Each of the boys fought with some of the other boys.,1,0.99,intermediate
+John's mother likes himself.,0,0.22,beginner
+Mary revealed himself to John.,0,0.38,beginner
+Mary believes that Bill saw himself.,1,0.89,beginner
+John heard that they criticized themselves.,0,0.28,beginner
+Mary thinks that she is smart.,1,0.74,beginner
+Henry found that Bill is sad.,1,0.98,beginner
+John considers himself proud of Mary.,1,0.79,beginner
+You should sit before there.,0,0.28,beginner
+There is a nurse available.,1,0.91,beginner
+Everyone hopes everyone to sleep.,0,0.32,beginner
+Everyone hopes that he will sleep.,1,0.98,beginner
+"Only Churchill remembered Churchill giving the Blood, Sweat and Tears speech.",0,0.07,intermediate
+John promise Mary to shave himself.,1,0.85,beginner
+John convinced Bill that Mary should sleep.,1,0.82,intermediate
+I saw Bill while you did so Mary.,0,0.23,intermediate
+What Mary did Bill was give a book.,0,0.06,intermediate
+The bears sniffed,1,0.74,beginner
+to steal talismans from witches is dangerous,1,0.78,intermediate
+Anson demonized,0,0.15,beginner
+You kicked yourselves,1,0.83,beginner
+The book that I said that I'd never read.,1,0.88,intermediate
+Anson demonized up the Khyber,0,0.31,beginner
+It is not true that I might be going to the party.,1,0.82,intermediate
+Kick you!,0,0.2,beginner
+Jason persuaded the doctor to treat Medea,1,0.77,intermediate
+Who did you get an accurate description of?,1,0.88,intermediate
+The Peter we all like was at the party,1,0.8,intermediate
+The government's imposition of a fine.,1,0.71,beginner
+Did Athena help us?,1,0.83,beginner
+You wanted to meet the man I saw.,1,0.84,intermediate
+Anson demonized David every day,1,0.77,beginner
+There is a programme about Euripides on a Radio 4 tonight?,1,0.87,intermediate
+Medea denied poisoning the phoenix.,1,0.87,beginner
+The elixir was hidden in a hole in the ground,1,0.91,intermediate
+"Extremely frantically, Anson danced at Trade",1,0.89,beginner
+What did you ask who Medea gave?,0,0.32,intermediate
+It's Anson that I like,1,0.79,beginner
+Medea tried the nurse to poison her children.,0,0.39,intermediate
+I felt that I know you.,1,0.86,beginner
+Will he can do it?,1,0.83,beginner
+I ate that she was happy,0,0.31,beginner
+Anson believed himself to be handsome.,1,0.81,beginner
+We arrived about six o'clock,1,0.85,beginner
+Gilgamesh is having fought the dragon.,0,0.36,beginner
+Anson thought that himself was happy.,0,0.43,beginner
+Fortunately Hermione passed biology,1,0.98,beginner
+I might be not going to the party but washing my hair,1,0.85,intermediate
+I thought he liked myself,0,0.25,beginner
+The butler sent the poison to Dinah.,1,0.94,intermediate
+Jason happens to appear to seem to be sick.,1,0.79,intermediate
+What did you ask who saw?,0,0.41,beginner
+We linguists love to argue,1,0.85,beginner
+He can will go,0,0.06,beginner
+How fierce the battle?,0,0.04,beginner
+Which king did you ask which city invaded?,0,0.41,intermediate
+It is some disgruntled old pigs in those ditches that humans love to eat.,1,0.72,advanced
+That banana is eating the monkey.,1,0.78,beginner
+Burn them!,1,0.8,beginner
+It stinks that Aphrodite is omnipotent.,1,0.75,beginner
+Agamemnon seems to be a maniac,1,0.79,beginner
+Will Anson come to the party?,1,0.92,beginner
+I wondered who Medea had poisoned.,1,0.7,beginner
+I inquired when could we leave.,0,0.41,beginner
+They kicked them,1,0.96,beginner
+The monkey is ate the banana,0,0.18,beginner
+I would like to could swim,0,0.08,beginner
+I kicked myself,1,0.88,beginner
+The bookcase ran,0,0.06,beginner
+I shaved myself.,1,0.81,beginner
+Anson became a muscle bound.,0,0.47,beginner

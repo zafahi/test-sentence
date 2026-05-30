@@ -1,0 +1,119 @@
+{
+  "evaluated_at": "2026-05-30T09:40:50.429159+00:00",
+  "model_path": "C:\\Users\\zacky\\OneDrive\\Documents\\tugas\\Dicoding\\capstone\\lumen\\ai\\grammar\\models\\grammar_acceptability.keras",
+  "thresholds": {
+    "min_accuracy": 0.85,
+    "max_mae": 0.02
+  },
+  "splits": [
+    {
+      "dataset": "cola+jfleg",
+      "split": "train",
+      "samples": 10955,
+      "accuracy": 0.6926,
+      "mae": 0.2419,
+      "meets_min_accuracy": false,
+      "meets_max_mae": false,
+      "rubric_passed": false,
+      "by_source": {
+        "cola": {
+          "count": 8551,
+          "accuracy": 0.7369898257513741,
+          "mae": 0.2042853832244873
+        },
+        "jfleg_corrected": {
+          "count": 1202,
+          "accuracy": 0.961730449251248,
+          "mae": 0.14287561178207397
+        },
+        "jfleg_flawed": {
+          "count": 1202,
+          "accuracy": 0.10732113144758736,
+          "mae": 0.608208417892456
+        }
+      }
+    },
+    {
+      "dataset": "cola+jfleg",
+      "split": "val",
+      "samples": 827,
+      "accuracy": 0.6336,
+      "mae": 0.2866,
+      "meets_min_accuracy": false,
+      "meets_max_mae": false,
+      "rubric_passed": false,
+      "by_source": {
+        "cola": {
+          "count": 527,
+          "accuracy": 0.6925996204933587,
+          "mae": 0.23252025246620178
+        },
+        "jfleg_corrected": {
+          "count": 150,
+          "accuracy": 0.9733333333333334,
+          "mae": 0.1484689563512802
+        },
+        "jfleg_flawed": {
+          "count": 150,
+          "accuracy": 0.08666666666666667,
+          "mae": 0.6145997047424316
+        }
+      }
+    },
+    {
+      "dataset": "cola+jfleg",
+      "split": "test",
+      "samples": 818,
+      "accuracy": 0.6235,
+      "mae": 0.2886,
+      "meets_min_accuracy": false,
+      "meets_max_mae": false,
+      "rubric_passed": false,
+      "by_source": {
+        "cola": {
+          "count": 516,
+          "accuracy": 0.6782945736434108,
+          "mae": 0.2340962439775467
+        },
+        "jfleg_corrected": {
+          "count": 151,
+          "accuracy": 0.9602649006622517,
+          "mae": 0.1511986255645752
+        },
+        "jfleg_flawed": {
+          "count": 151,
+          "accuracy": 0.09933774834437085,
+          "mae": 0.6124182939529419
+        }
+      }
+    }
+  ],
+  "primary": {
+    "dataset": "cola+jfleg",
+    "split": "test",
+    "samples": 818,
+    "accuracy": 0.6235,
+    "mae": 0.2886,
+    "meets_min_accuracy": false,
+    "meets_max_mae": false,
+    "rubric_passed": false,
+    "by_source": {
+      "cola": {
+        "count": 516,
+        "accuracy": 0.6782945736434108,
+        "mae": 0.2340962439775467
+      },
+      "jfleg_corrected": {
+        "count": 151,
+        "accuracy": 0.9602649006622517,
+        "mae": 0.1511986255645752
+      },
+      "jfleg_flawed": {
+        "count": 151,
+        "accuracy": 0.09933774834437085,
+        "mae": 0.6124182939529419
+      }
+    }
+  },
+  "rubric_passed": false
+}

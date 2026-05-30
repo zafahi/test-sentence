@@ -1,0 +1,517 @@
+sentence,label,acceptability_score,difficulty
+Somebody just left - guess who.,1,0.93,beginner
+"They claimed they had settled on something, but it wasn't clear what they had settled on.",1,0.83,advanced
+"If Sam was going, Sally would know where.",1,0.96,intermediate
+"They're going to serve the guests something, but it's unclear what.",1,0.91,intermediate
+She's reading. I can't imagine what.,1,0.73,beginner
+John said Joan saw someone from her graduating class.,1,0.99,intermediate
+John ate dinner but I don't know who.,0,0.37,intermediate
+"She mailed John a letter, but I don't know to whom.",0,0.39,intermediate
+I served leek soup to my guests.,1,0.74,intermediate
+I served my guests.,1,0.84,beginner
+"She was bathing, but I couldn't make out who.",0,0.18,intermediate
+She knew French for Tom.,0,0.45,beginner
+John is tall on several occasions.,0,0.32,beginner
+"The ship sank, but I don't know with what.",0,0.4,intermediate
+"They noticed the painting, but I don't know for how long.",0,0.22,intermediate
+"John was tall, but I don't know on what occasions.",0,0.11,intermediate
+Joan ate dinner with someone but I don't know who.,1,0.87,intermediate
+Joan ate dinner with someone but I don't know who with.,1,0.72,intermediate
+"I know that Meg's attracted to Harry, but they don't know who.",0,0.41,intermediate
+"Since Jill said Joe had invited Sue, we didn't have to ask who.",0,0.31,advanced
+"I know that Meg's attracted to Harry, but they don't know who.",1,0.93,intermediate
+"She said she had spoken to everybody, but he wasn't sure who.",0,0.17,intermediate
+"Each of the performers came in, but were sitting so far back that we couldn't see who.",0,0.48,advanced
+She didn't talk to one student.,1,0.97,beginner
+"She doesn't meet anyone for dinner, but they can't figure out who.",0,0.38,intermediate
+Everyone relies on someone. It's unclear who.,1,0.76,intermediate
+"Each student wrote a paper on a Mayan language, but I don't remember which one.",1,0.84,advanced
+"The newspaper has reported that they are about to appoint someone, but I can't remember who the newspaper has reported that they are about to appoint.",1,0.71,advanced
+"The newspaper has reported that they are about to appoint someone, but I can't remember who they are about to appoint.",1,0.75,advanced
+"Most columnists claim that a senior White House official has been briefing them, and the newspaper today reveals which one.",1,0.9,advanced
+"Most columnists claim that a senior White House official has been briefing them, but none will reveal which one.",1,0.92,advanced
+"Bill wondered how many papers Sandy had read, but he didn't care which ones.",1,0.99,advanced
+"I never know which papers Sandy has read, but I usually know how many.",1,0.8,advanced
+Sandy had read how many papers?!,1,0.81,beginner
+"Everybody gets on well with a certain relative, but often only his therapist knows which one.",1,0.84,advanced
+Which book did each author recommend?,1,0.76,beginner
+His or her least known work.,1,0.74,beginner
+"They were going to meet sometime on Sunday, but the faculty didn't know when.",1,0.84,advanced
+"John likes some students, but I don't know who.",1,0.77,intermediate
+I don't know who John likes.,1,0.9,beginner
+"John likes some students, but I don't know who John likes some students.",0,0.21,advanced
+"Joan said she talked to the students, but Fred couldn't figure out who.",0,0.41,advanced
+"He announced he had eaten the asparagus, but we didn't know what.",0,0.34,intermediate
+"She was reading the books under the table, but Fred didn't know what books.",1,0.79,advanced
+"He announced he would marry the woman he loved most, but none of his relatives could figure out who.",1,0.95,advanced
+She talked to John or Mary but I don't know which.,1,0.94,intermediate
+She talked to John or Mary but I don't know which one.,1,0.82,intermediate
+"She talked to Harry, but I don't know who else.",1,0.79,intermediate
+"I will see them, but I don't know how many of them.",1,0.9,intermediate
+Everyone who knows either Susan or Laura likes her.,1,0.74,intermediate
+She said she talked to three students but I don't know how many.,0,0.1,advanced
+She said she talked to those students but I don't know how many.,0,0.0,advanced
+"He shouted again, but I don't know who to.",1,0.94,intermediate
+"She was dancing with somebody, but I don't know who with.",1,0.9,intermediate
+"Several firefighters were injured, but it's not known.",1,0.91,intermediate
+"Meg is attracted to Harry, but they don't know who she is attracted to.",1,0.93,advanced
+"Sandy was trying to work out which students would be able to solve a certain problem, but she wouldn't tell us which one.",1,0.84,advanced
+"Sandy was trying to work out which students would be able to solve a certain problem, but she wouldn't tell us which one.",0,0.28,advanced
+"John and someone were dancing together, but I don't know who.",0,0.07,intermediate
+"The TA's have been arguing about whether some student or other should pass, but I can't now remember which one.",1,0.73,advanced
+It has been determined that somebody will be appointed; it's just not clear yet who.,0,0.33,advanced
+"Sally asked if somebody was going to fail math class, but I can't remember who.",0,0.23,advanced
+"The TA's have been arguing about whether some student or other should pass, but I can't now remember which one.",0,0.28,advanced
+"Sandy is very anxious to see if the students will be able to solve the homework problem in a particular way, but she won't tell us which.",1,0.93,advanced
+"Sandy is very anxious to see if the students will be able to solve the homework problem in a particular way, but she won't tell us in which way.",1,0.89,advanced
+"Clinton is anxious to find out which budget dilemmas Panetta would be willing to tackle in a certain way, but he won't say in which.",1,0.87,advanced
+"Sandy is wondering whether there will be students who have to drop the class for a certain reason, but she won't reveal what.",1,0.87,advanced
+In which way is Sandy very anxious to see if the students will be able to solve the homework problem?,0,0.15,advanced
+In which way is Clinton anxious to find out which budget dilemmas Panetta would be willing to solve?,0,0.02,advanced
+"I know how many assignments I've graded, but I don't know how many Bill has.",1,0.83,advanced
+What did you leave before they did?,0,0.11,intermediate
+What did you leave before they started playing?,0,0.2,intermediate
+Sandy was trying to work out which students would be able to solve a certain problem.,1,0.96,advanced
+The administration has issued a statement that it is willing to meet with one of the student groups.,1,0.77,advanced
+Sandy was trying to work out which students would be able to solve a problem.,1,0.72,advanced
+The administration has issued a statement that it is willing to meet a student group.,1,0.78,advanced
+"The administration has issued a statement that it is willing to meet a student group, but I'm not sure which one.",1,0.79,advanced
+"I think Agnes said that Bill would speak, but I don't remember what about.",1,0.9,advanced
+Agnes wondered how John could eat but it's not clear what.,0,0.27,intermediate
+"Tony sent Mo a picture that he painted, but it's not clear with what.",0,0.38,advanced
+She's been dancing but we don't know with whom.,1,0.9,intermediate
+Who did they see someone?,0,0.2,beginner
+It was believed by everybody that Mary was a thief.,1,0.94,intermediate
+That professor is feared by all students.,1,0.75,intermediate
+Mary was respected by John.,1,0.71,beginner
+Ted was bitten by the spider.,1,0.73,beginner
+The book was by John written.,0,0.35,beginner
+The argument was summed by the coach up.,0,0.23,intermediate
+The paper was written up by John.,1,0.75,intermediate
+The paper was written by John up.,0,0.25,intermediate
+John was spoken to by Mary.,1,0.75,beginner
+John was spoken by Mary to.,0,0.34,beginner
+The book was seen by Mary.,1,0.83,beginner
+John was seen the book.,0,0.19,beginner
+The book was written.,1,0.79,beginner
+John was spoke by Mary to.,0,0.31,beginner
+The table was wiped clean by John.,1,0.81,intermediate
+The table was wiped by John clean.,0,0.04,intermediate
+Mary was given by John the book.,0,0.06,intermediate
+John was believed to be telling the truth by Mary.,1,0.99,intermediate
+John was believed by Mary to be telling the truth.,1,0.97,intermediate
+The car was driven by John to Maine.,1,0.91,intermediate
+It was believed by the students that they would have an exam.,1,0.78,intermediate
+The magazines were sent to herself by Mary.,0,0.47,intermediate
+Chocolate eggs were hidden from each other by the children.,0,0.38,intermediate
+The magazines were sent by Mary to herself.,1,0.92,intermediate
+Chocolate eggs were hidden from no child by any adult.,1,0.83,intermediate
+Tabs were kept on each agent by the other.,1,0.78,intermediate
+Chocolate eggs were hidden from every child by his mother.,1,0.73,intermediate
+Books were taken from no student and given to Mary.,1,0.97,intermediate
+Books were taken from no student and given to Mary by any professor.,0,0.22,advanced
+Books were taken from each student by the other.,1,0.76,intermediate
+Books were taken from each student and given to Mary.,1,0.79,intermediate
+Books were taken from each student and given to Mary by the other.,0,0.28,advanced
+Jack hates Sue and is loved by Mary.,1,0.75,intermediate
+Vera sent a baby alligator to Max and a leather dinosaur to Phyllis.,1,0.96,advanced
+Either Sam plays the bassoon or Jekyll the oboe.,1,0.93,intermediate
+"Sam doesn't play bassoon, nor Medusa oboe.",1,0.92,intermediate
+"Bill ate the peaches, but Harry the grapes.",0,0.21,intermediate
+I no more could have stolen that steak than Jack the diamonds.,1,0.89,intermediate
+Bill ate more peaches than Harry did grapes.,1,0.88,intermediate
+Bill ate the peaches and Harry did the grapes.,0,0.32,intermediate
+"Tom will smoke the grass, and Reuben has the hash.",0,0.04,intermediate
+"If the ants were called elephants and elephants ants, I'd be able to squash an elephant.",1,0.82,advanced
+"Simon quickly dropped the gold, and Jack the diamonds.",1,0.71,intermediate
+"Bob tried to wash himself, and Mary to read the funnies.",1,0.85,intermediate
+"Harry told Sue that Albania is a lovely place for a vacation, and Tom told Sally that Albania is a lovely place for a vacation.",1,0.8,advanced
+"Harry told Sue that Albania is a lovely place for a vacation, and Tom.",1,0.74,advanced
+"Max seemed to be trying to begin to love Harriet, and Fred to be trying to begin to love Sue.",1,0.73,advanced
+"Max seemed to be trying to force Ted to leave the room, and Walt, Ira.",1,0.88,advanced
+"Max seemed to be trying to force Ted to leave the room, and Walt to stay a little longer.",0,0.08,advanced
+"Arizona elected Goldwater Senator, and Massachusetts, McCormack.",0,0.45,intermediate
+"Millie will send the President an obscene telegram, and Paul, the Secretary a rude letter.",0,0.28,advanced
+Maytag will give a brand-new dryer to the winner of the Mrs.,0,0.17,intermediate
+"Bill didn't eat the peaches, nor Harry.",0,0.29,intermediate
+"Bill ate the peaches, and Harry did, too.",1,0.71,intermediate
+"Bill must quickly eat the peaches, and Harry must slowly.",0,0.47,intermediate
+"Whenever Russia has made a major political blunder, the U.S. has too.",1,0.84,intermediate
+Bill's story about Sue and Max's about Kathy both amazed me.,1,0.93,intermediate
+I bought three quarts of wine and two of Clorox.,1,0.72,intermediate
+"Scientists at the South Hanoi Institute of Technology have succeeded in raising one dog with five legs, another with a cow's liver, and a third with no head.",1,0.85,advanced
+"Bill's story about Sue may be amazing, but Max's is virtually incredible.",1,0.85,intermediate
+"I like Bill's yellow shirt, but not Max's.",1,0.98,intermediate
+Bill's funny story about Sue and Max's boring one about Kathy both amazed me.,1,0.87,advanced
+Bill's wine from France and Ted's from California cannot be compared.,1,0.84,intermediate
+"As a teacher, you have to deal simultaneously with the administration's pressure on you to succeed, and the children's to be a nice guy.",0,0.13,advanced
+Neither Von Karajan's recording of Beethoven's 6th on Columbia nor Klemperer's on Angel has the right tempo.,1,0.8,advanced
+Gould's performance of Bach on the piano doesn't please me anywhere as much as Ross's on the harpsichord.,0,0.26,advanced
+Tom's dog with one eye attacked Frank's with three legs.,0,0.22,intermediate
+"Because Steve's of a spider's eye had been stolen, I borrowed Fred's diagram of a snake's fang.",0,0.01,advanced
+Neither von Karajan's recording of Beethoven's 6th on Columbia nor Klemperer's has the right tempo.,1,0.95,advanced
+Tom's dog with one eye attacked Fred's.,1,0.97,intermediate
+I borrowed Fred's diagram of a snake's eye because Steve's had been stolen.,1,0.74,advanced
+Jerry attempted to blow up the Pentagon.,1,0.87,intermediate
+So fast did he run that nobody could catch him.,1,0.73,intermediate
+"Bill bought a red house, and Max bought one too.",1,0.9,intermediate
+Who always drinks milk?,1,0.78,beginner
+The book which inspired them was very long.,1,0.9,intermediate
+The book what inspired them was very long.,0,0.36,intermediate
+I know the person whose mother died.,1,0.93,intermediate
+The person whose mother's dog we were all fond of.,1,0.73,intermediate
+I wonder whose mother died.,1,0.97,beginner
+I wonder whose mother's dog died.,1,0.77,beginner
+I wonder to whom they dedicated the building.,1,0.71,intermediate
+Give me the phone number of the person whose mother's dog died.,1,0.87,intermediate
+This is the senator to whose mother's friend's sister's I sent the letter.,1,0.81,advanced
+I want goes to the store.,0,0.41,beginner
+I wonder what to be a clown on the cover of.,0,0.4,intermediate
+Bother you that Kim left!,0,0.16,beginner
+A student who to talk to us just walked in.,0,0.47,intermediate
+Whose bagels do you like?,1,0.79,beginner
+I wonder in whom to place my trust.,1,0.85,intermediate
+There were several old rocks songs that she and I were the only two who knew.,1,0.78,advanced
+It was to to amuse us that Kim was singing that they wanted.,0,0.46,advanced
+What they feared most was to be no one available to help them.,0,0.08,advanced
+We tried to amuse them that Kim was singing.,0,0.02,intermediate
+"Mary asked me if, in St. Louis, John could rent a house cheap.",1,0.83,advanced
+"Mary arranged for, in St. Louis, John to rent a house cheap.",0,0.49,intermediate
+It would be unwise for there to be no fire exit.,1,0.97,intermediate
+I believe there to be no way out.,1,0.92,intermediate
+I wonder in whom them to place their trust.,0,0.44,intermediate
+I wonder whom us to trust.,0,0.44,beginner
+I wonder who for us to trust.,0,0.25,intermediate
+I wonder who to place my trust in.,1,0.79,intermediate
+I know the people that voted in the election.,1,0.93,intermediate
+I threw away a book that Sandy thought we had read.,1,0.9,intermediate
+I thought that you were sick.,1,0.81,beginner
+I dislike the people in who we placed our trust.,0,0.05,intermediate
+I dislike the company in which we placed our trust.,1,0.92,intermediate
+I dislike the people in whose house we stayed.,1,0.78,intermediate
+I dislike the person with whom we were talking.,1,0.98,intermediate
+"Jones, that we were talking to last night, always watches football games alone.",0,0.12,advanced
+A letter was received that Jones would be upset by.,1,0.74,intermediate
+A letter was received Jones would be upset by.,0,0.41,intermediate
+I saw someone yesterday I hadn't seen for years.,1,0.75,intermediate
+Something happened I couldn't really talk about.,1,0.75,intermediate
+The only person that I like whose kids Dana is willing to put up with is Pat.,1,0.88,advanced
+The book that I like which everyone else in the class hates was written by John.,1,0.96,advanced
+The only person whose kids Dana is willing to put up with was written by John.,0,0.1,advanced
+The book that I like - everyone else in the class hates.,0,0.15,intermediate
+The only person whose kids Dana is willing to put up with is Pat.,1,0.93,advanced
+Which book's author did you meet?,1,0.99,beginner
+Which boy's mother did you meet who you liked?,0,0.25,intermediate
+Which book's author did you meet who you liked?,0,0.07,intermediate
+Which boy's mother did you meet?,1,0.7,beginner
+All who lost money in the scam are eligible for the program.,1,0.77,intermediate
+Who for Sandy to talk to is still enrolled in the class?,0,0.06,intermediate
+Who who you like does Sandy also like?,1,0.9,intermediate
+Everything you like is on the table.,1,0.74,intermediate
+The bills passed by the House yesterday that we objected to were vetoed.,1,0.85,advanced
+The only people being added to our group who were at Harvard were students.,1,0.91,advanced
+We like ourselves.,1,0.87,beginner
+Nobody likes us.,1,0.76,beginner
+Leslie likes ourselves.,0,0.39,beginner
+Ourselves like ourselves.,0,0.35,beginner
+She voted for herself.,1,0.92,beginner
+We gave us presents.,0,0.06,beginner
+We gave ourselves presents.,1,0.74,beginner
+We gave presents to ourselves.,1,0.98,beginner
+We gave us to the cause.,0,0.19,beginner
+We gave ourselves to the cause.,1,0.79,beginner
+Leslie told us about us.,0,0.24,beginner
+Leslie told ourselves about us.,0,0.32,beginner
+We think that Leslie likes us.,1,0.99,beginner
+We think that Leslie likes ourselves.,0,0.14,beginner
+Our friends like us.,1,0.98,beginner
+Those pictures of us offended us.,1,0.71,beginner
+We found your letter to ourselves in the trash.,0,0.27,intermediate
+Vote for you!,0,0.31,beginner
+Vote for yourself!,1,0.73,beginner
+We appeared to them to vote for themselves.,0,0.07,intermediate
+We admired the pictures of us in the album.,1,0.83,intermediate
+We admired the pictures of ourselves in the album.,1,0.99,intermediate
+Leslie used a pen.,1,0.88,beginner
+We put the pigs in a pen.,1,0.98,intermediate
+We need to pen the pigs to keep them from getting into the corn.,1,0.94,advanced
+They should pen the letter quickly.,1,0.84,beginner
+The car won't run.,1,0.94,beginner
+This dye will run.,1,0.71,beginner
+She can run an accelerator.,1,0.73,beginner
+These stockings will run.,1,0.95,beginner
+We need another run to win.,1,0.94,beginner
+Lee saw the student with a telescope.,1,0.77,intermediate
+I forgot how good beer tastes.,1,0.86,beginner
+Visiting relatives can be boring.,1,0.88,beginner
+If only Superman would stop flying planes!,1,0.96,intermediate
+That's a new car dealership.,1,0.88,beginner
+I know you like the back of my hand.,1,0.82,intermediate
+Max is on the phone now.,1,0.81,beginner
+I saw her duck.,1,0.83,beginner
+I'm creating a committee. Kim – you're in charge.,1,0.9,intermediate
+Lights go out at ten. There will be no talking afterwards.,1,0.96,intermediate
+They found the book on the atom.,1,0.84,intermediate
+Which experts testified against defendants who exposed them?,1,0.77,intermediate
+List all experts for the defendant who represented himself.,1,0.77,intermediate
+List associates of each defendant who speaks Spanish.,1,0.92,intermediate
+They lost themselves' books.,0,0.4,beginner
+Some sentences go on and on and on.,1,0.73,intermediate
+Sentences some go on and on and on and on.,0,0.03,intermediate
+That surprised me.,1,0.88,beginner
+I noticed the.,0,0.07,beginner
+They were interested in his.,1,0.95,beginner
+This is my favorite.,1,0.79,beginner
+A large dog chased a small cat.,1,0.74,intermediate
+Some people yell at noisy dogs in my neighborhood.,1,0.98,intermediate
+Some people yell at the dogs in my neighborhood.,1,0.75,intermediate
+Some people yell at the dogs.,1,0.79,beginner
+Some people yell at noisy dogs.,1,0.75,beginner
+Some people yell at dogs.,1,0.73,beginner
+Some people consider the noisy dogs dangerous.,1,0.71,intermediate
+Some people consider the dogs in my neighborhood dangerous.,1,0.72,intermediate
+Some people consider noisy dogs in my neighborhood dangerous.,1,0.75,intermediate
+Some people consider the dogs dangerous.,1,0.72,beginner
+Some people consider noisy dogs dangerous.,1,0.88,beginner
+Some people consider dogs in my neighborhood dangerous.,1,0.9,intermediate
+Some people consider dogs dangerous.,1,0.82,beginner
+People with children who use drugs should be locked up.,1,0.8,intermediate
+This disease gave Leslie a fever in Rome.,1,0.85,intermediate
+The love of my life and mother of my children would never do such a thing.,1,0.96,advanced
+"Most elections are quickly forgotten, but the election of 2000, everyone will remember for a long time.",1,0.96,advanced
+It is painting by Klee or drawing by Miro that the museum displays no.,0,0.02,advanced
+The defendant denied the accusation.,1,0.75,beginner
+The teacher disappeared the problem.,0,0.12,beginner
+The teacher handed the student.,0,0.12,beginner
+The bird sings.,1,0.87,beginner
+The bird sing.,0,0.2,beginner
+Birds sings.,0,0.02,beginner
+The birds give the worm a tug.,1,0.81,intermediate
+The bird give the worm a tug.,0,0.26,intermediate
+The birds gives the worm a tug.,0,0.05,intermediate
+Terry delighted in my pain.,1,0.95,beginner
+Terry delighted.,0,0.03,beginner
+Terry delighted my pain.,0,0.45,beginner
+Kerry remarked it was late.,1,0.73,beginner
+What additional categories and rules would be required to handle these verbs?,1,0.95,intermediate
+We created a monster.,1,0.97,beginner
+I was already aware of fact.,0,0.48,beginner
+The defendant deny the allegation.,0,0.39,beginner
+The defendants denies the allegation.,0,0.38,beginner
+The defendant walks.,1,0.89,beginner
+The defendant walk.,0,0.38,beginner
+The defendants walks.,0,0.07,beginner
+How many feature structures categories can label the first daughter?,1,0.86,intermediate
+The child put the toy on the table.,1,0.85,intermediate
+The teacher became angry with the students.,1,0.96,intermediate
+The teacher became.,0,0.23,beginner
+The jury believed the defendant lied.,1,0.82,beginner
+The guests dined.,1,0.89,beginner
+We relied on Leslie.,1,0.78,beginner
+We relied above Leslie.,0,0.07,beginner
+We celebrated in the streets.,1,0.84,beginner
+We celebrated in the streets in the rain on Tuesday in the morning.,1,0.83,advanced
+The children are happy of ice cream.,0,0.11,intermediate
+The children are fond with the ice cream.,0,0.18,intermediate
+The children are fond that they have ice cream.,0,0.18,intermediate
+A magazine appeared on the newsstands.,1,0.8,beginner
+A magazine about crime appeared on the newsstands.,1,0.81,intermediate
+Newsweek appeared on the newsstands.,1,0.91,beginner
+Newsweek about crime appeared on the newsstands.,0,0.15,intermediate
+The report that crime was declining surprised many people.,1,0.98,intermediate
+The book surprised many people.,1,0.97,beginner
+The book that crime was declining surprised many people.,0,0.24,intermediate
+The storm arrived after the picnic.,1,0.8,beginner
+The storm arrived while the picnic.,0,0.26,beginner
+The storm arrived while we ate lunch.,1,0.95,intermediate
+This dogs barked.,0,0.32,beginner
+These dogs barked.,1,0.94,beginner
+A chair was broken.,1,0.86,beginner
+They want them arrested.,1,0.89,beginner
+They preferred them arrested.,1,0.79,beginner
+We preferred them on our team.,1,0.92,beginner
+"With my parents as supportive as they are, I'll be in fine shape.",1,0.76,advanced
+We walks.,0,0.34,beginner
+Few dog barked.,0,0.42,beginner
+The dogs barked.,1,0.74,beginner
+I walk and Dana runs.,1,0.88,beginner
+They like us.,1,0.73,beginner
+Us like them.,0,0.36,beginner
+Kim likes dogs.,1,0.73,beginner
+Dogs like Kim.,1,0.98,beginner
+The person responsible confessed.,1,0.74,beginner
+The person confessed responsible.,0,0.47,beginner
+The cat slept soundly and furry.,0,0.39,beginner
+The soundly and furry cat slept.,0,0.29,beginner
+"Chris walks, Pat eats broccoli, and Sandy plays squash.",1,0.93,intermediate
+There was some particular dog who saved every family.,1,0.94,intermediate
+Susan frightens her.,1,0.98,beginner
+Susan told her a story.,1,0.78,beginner
+Susan told a story to her.,1,0.88,beginner
+Susan devoted herself to linguistics.,1,0.73,beginner
+Nobody told Susan about herself.,1,0.88,beginner
+That picture of Susan offended her.,1,0.75,beginner
+He offended Sandy.,1,0.87,beginner
+I enjoy yourself.,0,0.28,beginner
+They talk to themselves.,1,0.84,beginner
+Nobody told Susan.,1,0.86,beginner
+Protect yourself!,1,0.93,beginner
+Protect you!,0,0.39,beginner
+I met the person who left.,1,0.85,beginner
+Leslie slept.,1,0.88,beginner
+Chris handed Bo.,0,0.46,beginner
+Dana walked and Leslie ran.,1,0.74,beginner
+Dana walking and Leslie ran.,0,0.06,beginner
+Dana walking and Leslie running.,0,0.04,beginner
+the putter of books left.,0,0.32,beginner
+Kris donated a book to the library.,1,0.83,intermediate
+The police sprayed the protesters with water.,1,0.93,intermediate
+The police sprayed water on the protesters.,1,0.9,intermediate
+The students drove cars.,1,0.8,beginner
+These cars drive easily.,1,0.97,beginner
+The horse kicked me black and blue.,1,0.93,intermediate
+They yelled.,1,0.78,beginner
+The horse raced past the barn fell.,1,0.81,intermediate
+The horse that was raced past the barn fell.,1,0.79,intermediate
+The boat seen down the river sank.,1,0.75,intermediate
+The evidence assembled by the prosecution convinced the jury.,1,0.74,intermediate
+Lou forgot the umbrella.,1,0.98,beginner
+Lou forgot the umbrella in the closet.,1,0.83,intermediate
+Lou hoped the umbrella was broken.,1,0.81,beginner
+Lou hoped the umbrella in the closet.,0,0.36,intermediate
+Lou put the umbrella was broken.,0,0.27,beginner
+Lou put the umbrella in the closet.,1,0.98,intermediate
+The artist drew the child with a pencil.,1,0.93,intermediate
+The dog bit the cat.,1,0.84,beginner
+The cat was bitten the mouse.,0,0.18,beginner
+The cat was bitten the mouse by the dog.,0,0.48,intermediate
+Chris was handed Sandy a note by Pat.,0,0.35,intermediate
+Chris was handed a note.,1,0.99,beginner
+Chris was handed Sandy a note.,0,0.06,beginner
+TV puts dumb ideas in children's heads.,1,0.96,intermediate
+Dumb ideas are put in children's heads by TV.,1,0.89,intermediate
+Dumb ideas are put in children's heads.,1,0.74,intermediate
+Dumb ideas are put notions in children's heads by TV.,0,0.29,intermediate
+The patient died.,1,0.91,beginner
+The patient was died.,0,0.01,beginner
+Chris was handed.,0,0.22,beginner
+TV puts dumb ideas.,0,0.4,beginner
+He was arrested by the police.,1,0.79,beginner
+The cat got bitten.,1,0.84,beginner
+The cat were bitten by the dog.,0,0.22,intermediate
+There is a monster in Loch Ness.,1,0.79,intermediate
+It is obvious that Pat is lying.,1,0.98,intermediate
+Pat is the captain of the team.,1,0.93,intermediate
+Pat is hate Chris.,0,0.05,beginner
+There is a unicorn in the garden.,1,1.0,intermediate
+There was a felon elected to the city council.,1,0.96,intermediate
+There is a seat available.,1,0.79,beginner
+A seat available was in the last row.,0,0.41,intermediate
+Many people were fond of Pat.,1,0.73,beginner
+People are looking through the window.,1,1.0,beginner
+A felon was elected to the city council.,1,0.9,intermediate
+There loved Sandy.,0,0.32,beginner
+We talked to them about there.,0,0.04,beginner
+It mattered that the Giants had lost.,1,0.97,intermediate
+That dogs bark annoys people.,1,0.71,beginner
+It annoys people that dogs bark.,1,0.77,beginner
+That Chris knew the answer occurred to Pat.,1,0.74,intermediate
+It never occurred to Pat that Chris knew the answer.,1,0.93,intermediate
+That the Cardinal won the game gave Sandy a thrill.,1,0.76,intermediate
+It gave Sandy a thrill that the Cardinal won the game.,1,0.97,intermediate
+That Sandy had lied suggested.,0,0.32,beginner
+It loved Sandy.,0,0.02,beginner
+Cohen proved the independence of the continuum hypothesis.,1,0.7,intermediate
+Cohen proved that the continuum hypothesis was independent.,1,0.72,intermediate
+We forgot our invitations.,1,0.88,beginner
+Nobody saw Pat.,1,0.94,beginner
+That Fido barks annoys me.,1,0.77,beginner
+Fido barks.,1,0.95,beginner
+Chris dreads the bucket.,1,0.72,beginner
+The candidates bring advantage to the voters.,1,0.94,intermediate
+Tabs are kept on suspected drug dealers by the FBI.,1,0.98,intermediate
+Advantage is taken of every opportunity for improvement.,1,0.93,intermediate
+The bucket was kicked by Pat.,1,0.91,beginner
+John is sad.,1,0.95,beginner
+John loaded the wagon full with hay.,1,0.71,intermediate
+John loaded the wagon with hay green.,0,0.1,intermediate
+I presented John with it dead.,0,0.06,beginner
+Of whom are you thinking?,1,0.85,beginner
+John became rich.,1,0.92,beginner
+I gave John gold apples.,1,0.89,beginner
+how silly is Bill considered?,1,0.96,beginner
+how mad was Bill made?,1,0.75,beginner
+John is sick.,1,0.92,beginner
+John left singing.,1,0.76,beginner
+John is near Larry.,1,0.78,beginner
+John gave Bill the dog dead.,1,0.91,beginner
+Bill was struck by John as stupid.,0,0.48,intermediate
+John was struck as sick.,0,0.3,beginner
+John was struck by Bill's idiocy.,1,0.72,beginner
+John promised Bill to leave.,1,0.88,beginner
+John tried to leave.,1,0.71,beginner
+To leave would be a pleasure.,1,0.97,beginner
+John was struck by Bill as pompous.,0,0.35,intermediate
+John was promised by Bill to leave.,0,0.08,intermediate
+They make good cooks.,1,0.73,beginner
+there is nothing to do.,1,0.76,beginner
+John has something for Bill to do.,1,0.99,intermediate
+I am counting on Bill to incriminate himself.,1,0.84,intermediate
+On whom are you counting to incriminate himself?,1,0.94,intermediate
+I am counting on Bill to get there on time.,1,0.89,intermediate
+I would prefer to leave.,1,0.87,beginner
+I would hate for John to leave.,1,0.74,intermediate
+I would prefer for John to leave.,1,0.98,intermediate
+It was hated for John to leave.,0,0.15,intermediate
+John decided for Bill to get the prize.,0,0.28,intermediate
+John decided Bill to get the prize.,0,0.34,intermediate
+to die is no fun.,1,0.89,beginner
+John wants to leave.,1,0.98,beginner
+John counted on Bill to get there on time.,1,0.74,intermediate
+I bought Bill a book to read.,1,0.85,intermediate
+John told Mary that it would be important to leave early.,1,0.82,intermediate
+John told Mary that it was important to Fred to leave early.,1,0.84,intermediate
+"John, told Mary that it would be appropriate to leave together.",1,0.74,intermediate
+the election of John president surprised me.,0,0.07,intermediate
+John's arriving dead surprised me.,1,0.78,beginner
+the attempt by John to leave surprised me.,1,0.79,intermediate
+John left orders to follow Pete.,1,0.83,beginner
+John left us orders to follow Pete.,1,0.88,intermediate
+John left orders not to be disturbed.,1,0.89,intermediate
+That he is here is clear.,1,0.82,beginner
+It is a problem that he is here.,1,0.82,intermediate
+It bothers me that he is here.,1,0.77,intermediate
+John regretted it that Bill had a good time.,1,0.88,intermediate
+John believes it that Bill is here.,0,0.16,intermediate
+John believes it sincerely that Bill is here.,0,0.02,intermediate
+John is aware of it that Bill is here.,0,0.21,intermediate
+John felt it that Bill was tardy.,0,0.23,intermediate
+John believed it that Bill was tardy.,0,0.11,intermediate
+It was believed that Bill was tardy.,1,0.87,intermediate
+That John is reluctant seems.,0,0.28,beginner
+It is the problem that he is here.,0,0.34,intermediate
+That he is here is the problem.,1,0.89,intermediate
+The problem we are discussing is George.,1,0.9,intermediate
+It is to give up to leave.,0,0.15,intermediate
+It would prove our theory to be untenable for carrots to be vegetables.,1,0.94,advanced
+It was believed to be illegal by them to do that.,0,0.27,intermediate
+John grudgingly accepted judgments of his incompetence as an auto mechanic.,1,0.83,intermediate
+It was to John that I gave the book.,1,0.89,intermediate
+I bought it to read.,1,0.81,beginner
+I bought it to give to Pete.,1,0.85,intermediate
+I gave it to Pete to take to the fair.,1,0.92,intermediate
+I gave Pete the book to impress.,0,0.43,intermediate
+I wrote to Bill.,1,0.98,beginner
+I presented it to Bill to read.,1,0.85,intermediate
+I presented Bill with it to read.,0,0.25,intermediate
+I gave a book to Bill to read.,1,0.94,intermediate
+John thinks it would upset himself to die.,1,0.79,intermediate
+John made Bill mad at himself.,1,0.95,beginner
+John made Bill master of himself.,1,0.85,beginner
+The correspondence school made Bill a good typist.,1,0.73,intermediate
+The correspondence school sent Bill a good typist.,1,0.72,intermediate
+John considers Bill silly.,1,0.95,beginner
+John considers Bill to be silly.,1,0.72,beginner
+John bought a dog for himself to play with.,0,0.14,intermediate
+John arranged for himself to get the prize.,1,0.8,intermediate
+John talked to Bill about himself.,1,0.75,beginner
